@@ -1,0 +1,418 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Public Sans', sans-serif;
+}
+
+.heading-container {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1.5rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 2rem;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.menu-items {
+    display: none;
+}
+
+.menu-button {
+    background-color: white;
+}
+
+.menu-button:hover {
+    cursor: pointer;
+}
+
+.heading-images {
+    position: relative;
+}
+
+picture img {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    bottom: 0%;
+    z-index: -2;
+}
+
+.mockup-image {
+    margin-top: -9.5rem;
+    z-index: 0;
+}
+
+.heading-text {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.heading-text h1 {
+    font-weight: 400;
+    font-size: 2.5rem;
+    padding-bottom: 1rem;
+    color: hsl(233, 26%, 24%);
+}
+
+.heading-text p {
+    color: hsl(233, 8%, 62%);
+    line-height: 1.2;
+    padding-bottom: 1.3rem;
+}
+
+.btn-primary {
+    background-image: linear-gradient(45deg, hsl(192, 69%, 51%), hsl(136, 64%, 51%));
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 30px;
+}
+
+.choose-section {
+    padding: 1.5rem;
+    text-align: center;
+    background-color: hsl(220, 16%, 96%);
+}
+
+.choose-heading h2 {
+    font-weight: 400;
+    font-size: 2.5rem;
+    padding-bottom: 1rem;
+    color: hsl(233, 26%, 24%);
+}
+
+.choose-heading p {
+    color: hsl(233, 8%, 62%);
+    line-height: 1.2;
+    padding-bottom: 2rem;
+}
+
+.choose-card img {
+    margin: 0 auto;
+    padding-bottom: 1.5rem;
+    padding-top: 1.5rem;
+}
+
+.choose-card h3 {
+    font-weight: 400;
+    font-size: 1.5rem;
+    padding-bottom: 1rem;
+    color: hsl(233, 26%, 24%);
+}
+
+.choose-card p {
+    color: hsl(233, 8%, 62%);
+    line-height: 1.2;
+    padding-bottom: 2rem;
+}
+
+.article-section {
+    padding: 1.5rem;
+}
+
+.article-section h2 {
+    text-align: center;
+    padding: 2rem 0;
+    font-weight: 400;
+    font-size: 2rem;
+    color: hsl(233, 26%, 24%);
+}
+
+.article-cards img {
+    border-radius: 10px;
+}
+
+.article-card-text {
+    padding: 1.5rem;
+}
+
+.article-author {
+    color: hsl(233, 8%, 62%);
+    font-size: 0.9rem;
+    padding-bottom: 1rem;
+}
+
+.article-card-text h3 {
+    font-weight: 400;
+    font-size: rem;
+    padding-bottom: 1rem;
+    color: hsl(233, 26%, 24%);
+}
+
+.article-card-text p {
+    color: hsl(233, 8%, 62%);
+    line-height: 1.1;
+}
+
+.footer-section {
+    background-color: hsl(233, 26%, 24%);
+    text-align: center;
+}
+
+.logo-light {
+    margin: 0 auto;
+    padding-top: 2rem;
+}
+
+.social-media-icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    text-align: center;
+    padding-bottom: 1.5rem;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: white;
+    padding-bottom: 1rem;
+}
+
+.footer-links-column {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    padding-top: 1.5rem;
+}
+
+footer p {
+    color: white;
+}
+
+.menu-section {
+    position: absolute;
+    background-color: white;
+    top: 120%;
+    padding: 3rem 10rem;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 100%);
+}
+
+li {
+    list-style: none;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    
+    .heading-section {
+        margin-bottom: 2rem;
+    }
+
+    .heading-text {
+        padding: 2rem 3rem;
+    }
+
+    .heading-text p {
+        font-size: 1.2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .btn-primary {
+        padding: 1.5rem 3rem;
+        font-size: 1.2rem;
+    }
+
+    .menu-section {
+        padding: 3rem 10rem;
+        width: 93%;
+    }
+
+    li {
+        font-size: 2rem;
+    }
+
+    .article-section h2 {
+        font-size: 2.5rem;
+    }
+
+    .article-cards {
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+    }
+
+    .article-card-text p {
+        font-size: 1.4rem;
+    }
+
+    .article-card-text h3 {
+        font-size: 1.8rem;
+    }
+
+    .choose-section {
+        padding: 3rem;
+    }
+
+    .choose-heading p {
+        font-size: 1.3rem;
+    }
+
+    .choose-card img {
+        width: 20%;
+    }
+
+    .choose-card h3 {
+        font-size: 2rem;
+    }
+
+    .choose-card p {
+        font-size: 1.3rem;
+    }
+
+    .logo-light {
+        width: 35%;
+        height: auto;
+    }
+
+    .social-media-icons img {
+        width: 2rem;
+        height: auto;
+    }
+
+    .footer-links a {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    
+    .menu-items {
+        display: block;
+    }
+    
+    .heading-menu ul {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        color: hsl(233, 8%, 62%);
+        padding-top: 1rem;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .logo-dark {
+        width: 25%;
+        height: auto;
+    }
+
+    .heading-images-text {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row-reverse;
+    }
+
+    .heading-images {
+        position: relative;
+        width: 200%;
+    }
+
+    .background-image {
+        width: 1000px;
+        height: auto;
+        object-fit: cover;
+        position: absolute;
+        bottom: -18rem;
+        left: 20%;
+    }
+
+    .heading-text {
+        text-align: left;
+        padding-left: 3rem;
+        margin-top: 5rem;
+        width: 100%;
+    }
+
+    .mockup-image {
+        position: absolute;
+        bottom: -6rem;
+        right: 10%;
+        width: 400px;
+    }
+
+    .heading-text h1 {
+        font-size: 3rem;
+    }
+
+    .heading-text p {
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+
+    .choose-heading {
+        text-align: left;
+        width: 60%;
+        font-size: 1.5rem;
+    }
+    .choose-cards {
+        display: flex;
+        justify-content: space-between;
+        gap: 2rem;
+    }
+    .choose-card {
+        text-align: left;
+    }
+
+    .choose-card img {
+        margin: 0;
+    }
+
+    .choose-card p {
+        line-height: 1.5;
+    }
+
+    .article-section h2 {
+        padding-left: 3rem;
+        text-align: left;
+        font-size: 3.5rem;
+    }
+
+    .article-cards-container {
+        display: flex;
+    }
+
+    .footer-section {
+        display: flex;
+        justify-content: space-between;
+        padding: 2rem 3rem;
+        gap: 2rem;
+    }
+    
+    .logo-light {
+        width: 80%;
+        height: auto;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: row;
+        gap: 3rem;
+        padding-top: 1rem;
+    }
+
+    .footer-links a {
+        text-align: left;
+        font-size: 1.3rem;
+    }
+
+    .footer-button {
+        text-align: right;
+        margin-left: auto;
+        padding-top: 1rem;
+    }
+}
