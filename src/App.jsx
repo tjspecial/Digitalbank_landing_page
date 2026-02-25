@@ -9,13 +9,15 @@ function App() {
 
   return (
     <>
-      <Heading />
+      <main className="container">
+        <Heading />
 
-      <Choose />
+        <Choose />
 
-      <Article />
-      
-      <Footer />
+        <Article />
+        
+        <Footer />
+      </main>
     </>
   )
 }

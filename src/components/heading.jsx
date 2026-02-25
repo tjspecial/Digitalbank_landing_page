@@ -27,7 +27,7 @@ export default function Heading() {
                         </ul>
                     </nav>
                 </div>
-                <button className="btn-primary">Request Invite</button>
+                <button className="btn-primary one">Request Invite</button>
                 <button onClick={toggleMenu} className="menu-button">
                     <img 
                         src={isMenuOpen ? "./images/icon-close.svg" : "./images/icon-hamburger.svg"}
